@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>YOMI — Perfumes</title>
+  <meta name="description" content="YOMI — Perfumes premium, frescos y nocturnos. Descubre tu aroma." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Top bar -->
+  <header class="site-header" id="top">
+    <nav class="nav">
+      <a class="brand" href="#top" aria-label="Ir al inicio">
+        <span class="brand-mark">Y</span>
+        <span class="brand-name">YOMI</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#colecciones">Colecciones</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="openSearch" aria-label="Buscar">
+          🔎
+        </button>
+        <button class="cart-btn" id="openCart" aria-label="Abrir carrito">
+          🛍️ <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="pill">Perfumería · Premium · Ediciones limitadas</p>
+          <h1>Tu aroma, pero con <span class="accent">main character energy</span>.</h1>
+          <p class="lead">
+            YOMI mezcla notas limpias, florales y nocturnas para que tu presencia llegue antes que tú.
+          </p>
+          <div class="hero-cta">
+            <a class="btn primary" href="#catalogo">Ver catálogo</a>
+            <a class="btn ghost" href="#colecciones">Explorar colecciones</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat">
+              <div class="stat-num">48h</div>
+              <div class="stat-label">duración promedio</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num">+30</div>
+              <div class="stat-label">fragancias</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num">ENVÍO</div>
+              <div class="stat-label">rápido</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="bottle">
+            <div class="bottle-cap"></div>
+            <div class="bottle-body">
+              <div class="bottle-label">
+                <div class="bottle-title">YOMI</div>
+                <div class="bottle-sub">Eau de Parfum</div>
+              </div>
+              <div class="bottle-glow"></div>
+            </div>
+          </div>
+          <div class="orb orb-1"></div>
+          <div class="orb orb-2"></div>
+          <div class="orb orb-3"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collections -->
+    <section class="section" id="colecciones">
+      <div class="container">
+        <div class="section-head">
+          <h2>Colecciones</h2>
+          <p>Para cada mood: limpio, floral, oscuro, o “me voy a enamorar mal”.</p>
+        </div>
+
+        <div class="grid cols-3">
+          <article class="card">
+            <h3>Daylight</h3>
+            <p>Fresco, cítrico, limpio. Para días en los que quieres “soy paz”.</p>
+            <span class="tag">Cítrico</span><span class="tag">Acuático</span>
+          </article>
+          <article class="card">
+            <h3>Bloom</h3>
+            <p>Floral moderno, nada de abuela. Flores con actitud.</p>
+            <span class="tag">Floral</span><span class="tag">Almizcle</span>
+          </article>
+          <article class="card">
+            <h3>Midnight</h3>
+            <p>Ámbar, vainilla, maderas. Para cuando la noche te elige.</p>
+            <span class="tag">Ámbar</span><span class="tag">Amaderado</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalog -->
+    <section class="section" id="catalogo">
+      <div class="container">
+        <div class="section-head">
+          <h2>Catálogo</h2>
+          <p>Elige tu fragancia. Nosotros ponemos el drama elegante.</p>
+        </div>
+
+        <div class="controls">
+          <div class="search">
+            <input id="searchInput" type="search" placeholder="Buscar: vainilla, floral, cítrico..." />
+            <button class="btn small" id="clearSearch">Limpiar</button>
+          </div>
+
+          <div class="filters">
+            <label>
+              Familia
+              <select id="familySelect">
+                <option value="all">Todas</option>
+                <option value="Cítrico">Cítrico</option>
+                <option value="Floral">Floral</option>
+                <option value="Amaderado">Amaderado</option>
+                <option value="Acuático">Acuático</option>
+                <option value="Gourmand">Gourmand</option>
+                <option value="Ámbar">Ámbar</option>
+              </select>
+            </label>
+
+            <label>
+              Ordenar
+              <select id="sortSelect">
+                <option value="featured">Destacados</option>
+                <option value="price-asc">Precio: menor a mayor</option>
+                <option value="price-desc">Precio: mayor a menor</option>
+                <option value="name-asc">Nombre: A → Z</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="products" id="productGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="sobre">
+      <div class="container">
+        <div class="two-col">
+          <div>
+            <h2>Sobre YOMI</h2>
+            <p>
+              YOMI nació de una idea simple: <strong>oler increíble</strong> sin complicarte la vida.
+              Diseñamos perfumes con personalidad, fijación y un toque artístico.
+            </p>
+            <p class="muted">
+              Sin humo: esto es una demo de tienda. Si quieres, lo conectamos a un sistema real
+              (Stripe, Shopify, Mercado Pago, etc.).
+            </p>
+            <div class="badges">
+              <div class="badge">Cruelty-free</div>
+              <div class="badge">Packaging premium</div>
+              <div class="badge">Notas equilibradas</div>
+            </div>
+          </div>
+
+          <div class="faq">
+            <details open>
+              <summary>¿Cuánto dura el perfume?</summary>
+              <p>Depende de piel y clima, pero los EDP suelen durar varias horas. YOMI apunta a durar ✨bien✨.</p>
+            </details>
+            <details>
+              <summary>¿Hacen envíos?</summary>
+              <p>Sí. Agrega tus políticas reales aquí cuando lo publiques.</p>
+            </details>
+            <details>
+              <summary>¿Puedo cambiar/devolver?</summary>
+              <p>Incluye tu política. Recomendación: 7–14 días para cambios sellados.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contacto">
+      <div class="container">
+        <div class="section-head">
+          <h2>Contacto</h2>
+          <p>¿Dudas, mayoristas, collabs? Te leemos.</p>
+        </div>
+
+        <div class="contact">
+          <form class="form" id="contactForm">
+            <label>Nombre
+              <input required name="name" placeholder="Tu nombre" />
+            </label>
+            <label>Email
+              <input required name="email" type="email" placeholder="tu@email.com" />
+            </label>
+            <label>Mensaje
+              <textarea required name="message" rows="4" placeholder="Cuéntanos qué necesitas"></textarea>
+            </label>
+            <button class="btn primary" type="submit">Enviar</button>
+            <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="contact-card">
+            <h3>YOMI</h3>
+            <p class="muted">Perfumes para tu versión más icónica.</p>
+            <div class="mini-list">
+              <div>📦 Envíos: 24–72h (demo)</div>
+              <div>💬 Soporte: L–V, 10:00–18:00</div>
+              <div>📍 Ciudad: (pon tu ciudad)</div>
+            </div>
+            <div class="social">
+              <a href="#" aria-label="Instagram">Instagram</a>
+              <a href="#" aria-label="TikTok">TikTok</a>
+              <a href="#" aria-label="WhatsApp">WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div>
+          <div class="brand small">
+            <span class="brand-mark">Y</span><span class="brand-name">YOMI</span>
+          </div>
+          <p class="muted">© <span id="year"></span> YOMI. Todos los derechos reservados.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#catalogo">Catálogo</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#contacto">Contacto</a>
+          <a href="#top">Volver arriba ↑</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Search modal -->
+  <div class="modal" id="searchModal" aria-hidden="true" role="dialog" aria-label="Buscar productos">
+    <div class="modal-backdrop" data-close="search"></div>
+    <div class="modal-panel">
+      <div class="modal-head">
+        <h3>Buscar</h3>
+        <button class="icon-btn" data-close="search" aria-label="Cerrar">✕</button>
+      </div>
+      <input id="searchModalInput" type="search" placeholder="Escribe para buscar..." />
+      <p class="muted">Tip: prueba “vainilla”, “cítrico”, “madera”.</p>
+    </div>
+  </div>
+
+  <!-- Cart drawer -->
+  <div class="drawer" id="cartDrawer" aria-hidden="true" role="dialog" aria-label="Carrito">
+    <div class="drawer-backdrop" data-close="cart"></div>
+    <aside class="drawer-panel">
+      <div class="drawer-head">
+        <h3>Carrito</h3>
+        <button class="icon-btn" data-close="cart" aria-label="Cerrar">✕</button>
+      </div>
+      <div class="drawer-body" id="cartItems"></div>
+      <div class="drawer-foot">
+        <div class="total">
+          <span>Total</span>
+          <strong id="cartTotal">$0</strong>
+        </div>
+        <button class="btn primary" id="checkoutBtn">Finalizar compra</button>
+        <button class="btn ghost" id="clearCartBtn">Vaciar</button>
+        <p class="muted tiny">Checkout demo (sin pagos reales).</p>
+      </div>
+    </aside>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
